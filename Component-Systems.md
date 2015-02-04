@@ -2,7 +2,7 @@
 
 From [merriam-webster](http://www.merriam-webster.com/dictionary/system), a system is
 
-```"a group of related parts that move or work together"```
+> a group of related parts that move or work together
 
 Creating software is the process of building and managing systems. 
 
@@ -14,7 +14,7 @@ Systems and their components contain stateful data and processes that contain in
 
 From [merriam-webster](http://www.merriam-webster.com/dictionary/system), a component is
 
-```"one of the parts of something (such as a system or mixture) : an important piece of something"```
+> one of the parts of something (such as a system or mixture) : an important piece of something
 
 # Dependencies
 
@@ -28,3 +28,4 @@ Systems rarely exist in static states. Components can define behaviors or *metho
 
 Stuart Sierra's [component library](https://github.com/stuartsierra/component) provides structure to application systems by defining a semantic for expressing components and their dependency graphs. For a more detailed explanation, please see the component documentation. 
 
+For more about writing components, please see the [Components](../Components.md) wiki.
