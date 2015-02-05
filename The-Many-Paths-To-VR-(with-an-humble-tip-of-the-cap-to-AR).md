@@ -8,7 +8,7 @@ Just as the brand 'google' is synonymous with 'finding stuff on the internet', t
 
 What does the Oculus do? To be brief, stereoscopic imaging and head tracking. There is a boatload of detail to get into--I'll get to that on a need to know basis. But there is an interesting, humbler avenue to VR: your smart-phone + the browser.
 
-# WebVR versus Oculus Rift: Open Systems (Web) versus Closed Systems (Games and Apps)
+# Open Systems (Web) versus Closed Systems (Games and Apps)
 
 Nightly builds of both chrome and firefox have head-tracking and there are libraries that can handle your stereoscopic imaging. With something like google cardboard, you can take your means of rendering stuff to webgl and you hand it the headtracking values and have a VR experience.
 
