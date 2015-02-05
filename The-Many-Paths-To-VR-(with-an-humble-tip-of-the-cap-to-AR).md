@@ -4,7 +4,7 @@ I do not know where the use case boundaries are drawn with respect to Virtual Re
 This is a write-up about VR, but I think its important to begin asking ourselves what is the fundamental difference between these two types of technologies--what kinds of products make sense for the two mediums, etc...
 ![all hail the Triad](http://static1.businessinsider.com/image/54c01ac9ecad047656efa7d9-1200-600/ap488224629775.jpg)
 
-Just as the brand 'google' is synonymous with 'finding stuff on the internet', the Oculus Rift has become synonymous with virtual reality. But it's important to understand what the Oculus Rift is encapsulating and understand it to be one of many possible implementations.
+Just as the brand 'google' is synonymous with 'finding stuff on the internet', the Oculus Rift has become synonymous with virtual reality. But it's important to understand what the Oculus Rift is encapsulating and reason it to be one of many possible implementations.
 
 What does the Oculus do? To be brief, stereoscopic imaging and head tracking. There is a boatload of detail to get into--I'll get to that on a need to know basis. But there is an interesting, humbler avenue to VR: your smart-phone + the browser.
 
