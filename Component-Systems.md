@@ -28,4 +28,4 @@ Systems rarely exist in static states. Components can define behaviors or *metho
 
 Stuart Sierra's [component library](https://github.com/stuartsierra/component) provides structure to application systems by defining a semantic for expressing components and their dependency graphs. For a more detailed explanation, please see the component documentation. 
 
-For more about writing components, please see the [Components](../Components.md) wiki.
+For more about writing components, please see the [Components](../wiki/Components) wiki.
