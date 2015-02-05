@@ -16,6 +16,10 @@ I like the web--I think exploring lowres spaces where players/subjects are kept 
 
 I have done experiments with Unity and I have to say, the tooling is impressive. The developer is simply handed physics, lighting, and a tight feedback loop. The Oculus support takes about 3 clicks to get working. The surface area of what the hell could go wrong when working is covered by a large amount of users collectively asking questions, meaning most issues you are going to run into are solved by a stackoverflow post.
 
+# TO DO: Direct from the SDK
+
+# TO DO: Java accessing Oculus SDK
+
 # The One Weird Thing About Clojure That Will VR Your Life
 
 The weird thing is that clojure makes the two avenues of development of VR much less of a dilemma. Clojure can run in Unity (in an Alpha stage, but from what I have played with, it is VERY promising) and clojurescript runs in the browser.
